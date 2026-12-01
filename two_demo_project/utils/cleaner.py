@@ -1,4 +1,6 @@
+import re
 def clean_text(t):
-    if not isinstance(t,str):
+  if not isinstance(t,str):
         return ""
-    return t.strip().replace("\n"," ")
+  result = re.sub(r"\s+","",t)
+  return result
